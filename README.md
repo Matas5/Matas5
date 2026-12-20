@@ -29,7 +29,7 @@ I'm a software engineering student at Vilnius University interested in software 
 
 ### Connect
 
-[Website](https://matasandraitis.com) · [LinkedIn](https://www.linkedin.com/in/matasandraitis)
+[Website](https://matasandraitis.com) (currently down)· [LinkedIn](https://www.linkedin.com/in/matasandraitis)
 
 ### GitHub activity
 
